@@ -10,6 +10,10 @@ The full capacity and the bosonic case of PC-000249 remain open.
 [Earlier paper, proof, and code](https://ernopirinen.com/research/thermal-private-information/)
 · [OpenRSI problem PC-000249](https://openrsi.foundation/openrsi-physics/#commons/p/PC-000249)
 
+![Two-panel comic strip titled "Alice, Bob & Friends: 29-Use Thermal Qubit Witness": Panel 1 (1 CHANNEL USE) shows Alice sending a single qubit into a thermal qubit tube (gamma = 0.49, N = 0.01) heated by Maxwell's Demon while Bob sweats at I_c = 0 and Eve remarks that single-use coherent information is zero; Panel 2 (29 CHANNEL USES!) shows Alice and Charlie sending a linked 29-use entangled qubit chain through the same channel, startling Maxwell's Demon while Bob points at I_c / 29 approx 3.42 x 10^-6 bits/use > 0 and Victor holds a certified checkmark clipboard noting the PC-249 partial result while full capacity stays open.](comic/thermal-qubit-capacity-witness.png)
+
+*AI-generated illustration of the result (not part of the paper) — see [OpenRSI problem PC-000249](https://openrsi.foundation/openrsi-physics/#commons/p/PC-000249) and the [earlier one-use paper](https://ernopirinen.com/research/thermal-private-information/).*
+
 
 At damping probability $\gamma=49/100$ and bath excited-state probability
 $N=1/100$, the memoryless qubit generalized amplitude-damping channel has an
